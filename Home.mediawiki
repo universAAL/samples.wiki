@@ -2,7 +2,7 @@ Welcome to the samples wiki!
 
 == Sample Status ==
 
-lddi.bluetooth/continuaManager
+'''lddi.bluetooth/continuaManager'''
 <blockquote>
 A client to access Continua Devices via Bluetooth.
 '''unsupported'''<br>
@@ -10,7 +10,7 @@ see [https://github.com/universAAL/lddi/tree/master/lddi.bluetooth/doc LDDI docu
 Ontologies: ont.personalhealthdevice
 </blockquote>
 
-lddi.bluetooth/weighingScalePublisher
+'''lddi.bluetooth/weighingScalePublisher'''
 <blockquote>
 Publishes context event for data coming from a Continua weighting scale via Bluetooth.
 '''unsupported'''<br>
