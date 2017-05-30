@@ -3,7 +3,7 @@ Welcome to the samples wiki!
 == Sample Status ==
 
 
-'''activityhub/client'''
+'''[[ActivityHub-Client | activityhub/client]]'''
 <blockquote>
 Interaction with devices via activityhub ontology: logging events, query sensors, get sensor info.<br>
 Ontologies: ont.activityhub
