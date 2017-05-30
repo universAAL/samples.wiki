@@ -2,6 +2,19 @@ Welcome to the samples wiki!
 
 == Sample Status ==
 
+
+'''activityhub/client'''
+<blockquote>
+Interaction with devices via activityhub ontology: logging events, query sensors, get sensor info.<br>
+Ontologies: ont.activityhub
+</blockquote>
+
+'''activityhub/simulator'''
+<blockquote>
+Publish context events for activityhub devices (configurable).<br>
+Ontologies: ont.activityhub
+</blockquote>
+
 '''lddi.bluetooth/continuaManager'''
 <blockquote>
 A client to access Continua Devices via Bluetooth.
