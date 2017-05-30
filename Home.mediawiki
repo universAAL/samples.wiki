@@ -14,5 +14,6 @@ lddi.bluetooth/weighingScalePublisher
 <blockquote>
 Publishes context event for data coming from a Continua weighting scale via Bluetooth.
 '''unsupported'''<br>
+see [https://github.com/universAAL/lddi/tree/master/lddi.bluetooth/doc LDDI documentation]<br>
 Ontologies: ont.personalhealthdevice
 </blockquote>
