@@ -11,7 +11,7 @@ Ontologies: ont.activityhub
 
 '''activityhub/simulator'''
 <blockquote>
-Publish context events for activityhub devices (configurable).<br>
+Publish simulated context events for activityhub devices (configurable).<br>
 Ontologies: ont.activityhub
 </blockquote>
 
