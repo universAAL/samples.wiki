@@ -57,5 +57,10 @@ see [https://github.com/universAAL/lddi/tree/master/lddi.bluetooth/doc LDDI docu
 Ontologies: ont.personalhealthdevice
 </blockquote>
 
+'''smp.configurable.module'''
+<blockquote>
+Shows how to use the configuration framework.<br>
+Ontologies: -
+</blockquote>
 
 .....
