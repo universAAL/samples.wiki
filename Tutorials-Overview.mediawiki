@@ -1,0 +1,22 @@
+All tutorials can be found in the folder ''tutorials''.
+
+'''orchestrator scripts'''
+<blockquote>Scripts for the orchestratior, similar to the lighting sample.</blockquote>
+
+'''tut.context.bus.publisher'''
+<blockquote>Sending a context event.</blockquote>
+
+'''tut.context.bus.subscriber'''
+<blockquote>Receiving a context event.</blockquote>
+
+'''tut.context.bus.tryout'''
+<blockquote>Sending and receiving a context event. Must be run as ''JUnit test'' and can be used to play around with the parameters.</blockquote>
+
+'''tut.service.bus.caller'''
+<blockquote>Sending a service request.</blockquote>
+
+'''tut.service.bus.callee'''
+<blockquote>Receiving a service call.</blockquote>
+
+'''tut.service.bus.tryout'''
+<blockquote>Sending and receiving a service requests. Must be run as ''JUnit test'' and can be used to play around with the parameters.</blockquote>
