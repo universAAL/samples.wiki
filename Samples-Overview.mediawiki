@@ -8,6 +8,7 @@ Ontologies: ont.lighting
 '''[[ActivityHub-Client | activityhub/client]]'''
 <blockquote>
 Interaction with devices via activityhub ontology: logging events, query sensors, get sensor info.<br>
+Similar to Device Client<br>
 Ontologies: ont.activityhub
 </blockquote>
 
@@ -15,6 +16,13 @@ Ontologies: ont.activityhub
 <blockquote>
 Publish simulated context events for activityhub devices (configurable).<br>
 Ontologies: ont.activityhub
+</blockquote>
+
+'''[[Device-Client | device/client]]'''
+<blockquote>
+Interaction with devices via device ontology: logging events, query devices, switch device on/off.<br>
+Similar to ActivityHubClient<br>
+Ontologies: ont.device
 </blockquote>
 
 '''lddi.bluetooth/continuaManager'''
