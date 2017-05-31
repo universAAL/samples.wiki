@@ -1,8 +1,34 @@
 Welcome to the samples wiki!
 
-== Sample Status ==
+This repository contains a set of
+* tutorials: minimal versions for very specific tasks, e.g. sending a context event, meant to learn developing with universAAL.
+* samples: complete modules, partially with GUI, as example for your own development.
 
+== Tutorials ==
+All tutorials can be found in the folder ''tutorials''.
 
+'''orchestrator scripts'''
+<blockquote>Scripts for the orchestratior, similar to the lighting sample.</blockquote>
+
+'''tut.context.bus.publisher'''
+<blockquote>Sending a context event.</blockquote>
+
+'''tut.context.bus.subscriber'''
+<blockquote>Receiving a context event.</blockquote>
+
+'''tut.context.bus.tryout'''
+<blockquote>Sending and receiving a context event. Must be run as ''JUnit test'' and can be used to play around with the parameters.</blockquote>
+
+'''tut.service.bus.caller'''
+<blockquote>Sending a service request.</blockquote>
+
+'''tut.service.bus.callee'''
+<blockquote>Receiving a service call.</blockquote>
+
+'''tut.service.bus.tryout'''
+<blockquote>Sending and receiving a service requests. Must be run as ''JUnit test'' and can be used to play around with the parameters.</blockquote>
+
+== Samples ==
 '''[[ActivityHub-Client | activityhub/client]]'''
 <blockquote>
 Interaction with devices via activityhub ontology: logging events, query sensors, get sensor info.<br>
@@ -30,3 +56,6 @@ Publishes context event for data coming from a Continua weighting scale via Blue
 see [https://github.com/universAAL/lddi/tree/master/lddi.bluetooth/doc LDDI documentation]<br>
 Ontologies: ont.personalhealthdevice
 </blockquote>
+
+
+.....
