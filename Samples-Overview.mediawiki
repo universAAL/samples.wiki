@@ -1,3 +1,10 @@
+
+'''aapi'''
+<blockquote>
+Examples for the ''Annotated API'', that show a different approach to using the service bus. The examples are based on the lighting sample.<br>
+Ontologies: ont.lighting
+</blockquote>
+
 '''[[ActivityHub-Client | activityhub/client]]'''
 <blockquote>
 Interaction with devices via activityhub ontology: logging events, query sensors, get sensor info.<br>
@@ -24,6 +31,13 @@ Publishes context event for data coming from a Continua weighting scale via Blue
 '''unsupported'''<br>
 see [https://github.com/universAAL/lddi/tree/master/lddi.bluetooth/doc LDDI documentation]<br>
 Ontologies: ont.personalhealthdevice
+</blockquote>
+
+'''lighting'''
+<blockquote>
+The famous lighting sample that is often used to describe the development with universAAL. Manages some simulated light sources that can be queried, turned on/off, and dimmed (client only).<br>
+Consists of Client, Server, UI Client, and some scripts for the orchestrator<br>
+Ontologies: ont.lighting
 </blockquote>
 
 '''smp.configurable.module'''
