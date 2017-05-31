@@ -1,0 +1,35 @@
+'''[[ActivityHub-Client | activityhub/client]]'''
+<blockquote>
+Interaction with devices via activityhub ontology: logging events, query sensors, get sensor info.<br>
+Ontologies: ont.activityhub
+</blockquote>
+
+'''activityhub/simulator'''
+<blockquote>
+Publish simulated context events for activityhub devices (configurable).<br>
+Ontologies: ont.activityhub
+</blockquote>
+
+'''lddi.bluetooth/continuaManager'''
+<blockquote>
+A client to access Continua Devices via Bluetooth.<br>
+'''unsupported'''<br>
+see [https://github.com/universAAL/lddi/tree/master/lddi.bluetooth/doc LDDI documentation]<br>
+Ontologies: ont.personalhealthdevice
+</blockquote>
+
+'''lddi.bluetooth/weighingScalePublisher'''
+<blockquote>
+Publishes context event for data coming from a Continua weighting scale via Bluetooth.<br>
+'''unsupported'''<br>
+see [https://github.com/universAAL/lddi/tree/master/lddi.bluetooth/doc LDDI documentation]<br>
+Ontologies: ont.personalhealthdevice
+</blockquote>
+
+'''smp.configurable.module'''
+<blockquote>
+Shows how to use the configuration framework.<br>
+Ontologies: -
+</blockquote>
+
+.....
