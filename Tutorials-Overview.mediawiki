@@ -1,7 +1,7 @@
 All tutorials can be found in the folder ''tutorials''.
 
 '''orchestrator scripts'''
-<blockquote>Scripts for the orchestratior, similar to the lighting sample.</blockquote>
+<blockquote>Scripts for the orchestratior.</blockquote>
 
 '''tut.context.bus.publisher'''
 <blockquote>Sending a context event.</blockquote>
