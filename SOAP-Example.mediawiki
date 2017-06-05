@@ -6,7 +6,7 @@ The sample consists of:
 * '''client:'''<br>An example client that uses OSGi service to call a method from the server. Alternatively, a web service client could be used. The client only performs one simple call to turn off a light source at startup. If you want to use it again, you have to stop and re-start the bundle.
 
 To make use of these components, a few more bundles are required; this is shown in the Run Configuration ''cxf LightingService_xx'':
-* mvn:org.universaal.cxf.dosgi/org-universaal-cxf-dosgi/1.3.1:<br>The Apache CFX components are required to export OSGi services as web services.
-* Lighting Server:<br>As the SOAP server only acts as bridge between web service interface and the service bus, an actual implementation of the universAAL service is needed. In this example, the lighting server acts as provider of some simulated lamps.
-* Lighting Client:<br> The SOAP client is intentionally very simple and can only turn off a registered light source (the URI of that light source is even hardcoded). The Lighting Client provides a more comfortable interface to control these light sources. You can turn on the light source and re-start the SOAP client to turn one of them off.
+* '''mvn:org.universaal.cxf.dosgi/org-universaal-cxf-dosgi/1.3.1:'''<br>The Apache CFX components are required to export OSGi services as web services.
+* '''Lighting Server:'''<br>As the SOAP server only acts as bridge between web service interface and the service bus, an actual implementation of the universAAL service is needed. In this example, the lighting server acts as provider of some simulated lamps.
+* '''Lighting Client:'''<br> The SOAP client is intentionally very simple and can only turn off a registered light source (the URI of that light source is even hardcoded). The Lighting Client provides a more comfortable interface to control these light sources. You can turn on the light source and re-start the SOAP client to turn one of them off.
 
