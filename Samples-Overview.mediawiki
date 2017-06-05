@@ -1,3 +1,4 @@
+There are samples for the different functionalities of the platform. For beginners, we recommend to read the <a href="#lighting>lighting</a> sample.
 
 '''aapi'''
 <blockquote>
