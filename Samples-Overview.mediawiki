@@ -56,6 +56,12 @@ Shows how to use the configuration framework.<br>
 Ontologies: -
 </blockquote>
 
+'''[[SOAP-Example|smp.ri.exportComponent]]'''
+<blockquote>
+Shows a possible approach to export universAAL components as web services.<br>
+Ontologies: ont.lighting
+</blockquote>
+
 '''[[Sensor-Simulator-GUI|smp.sensor.simulator.gui]]'''
 <blockquote>
 Simulates some sensors by sending context events.<br>
