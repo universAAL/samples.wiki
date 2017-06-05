@@ -42,6 +42,7 @@ see [https://github.com/universAAL/lddi/tree/master/lddi.bluetooth/doc LDDI docu
 Ontologies: ont.personalhealthdevice
 </blockquote>
 
+<a name="lighting"></a>
 '''[[Lighting|lighting]]'''
 <blockquote>
 The famous lighting sample that is often used to describe the development with universAAL. Manages some simulated light sources that can be queried, turned on/off, and dimmed (client only).<br>
