@@ -120,5 +120,3 @@ Ontologies: ont.device, ont.lighting, ont.phWorld, ont.profile
 Examples for the ''Utility API'', a library that simplifies the usage of the buses.<br>
 Ontologies: ont.device, ont.phWorld, ont.profile
 </blockquote>
-
-.....
