@@ -3,3 +3,5 @@
 This repository contains a set of
 * [[Tutorials Overview|tutorials]]:<br>minimal versions for very specific tasks, e.g. sending a context event, that are meant to learn development with universAAL.
 * [[Samples Overview|samples]]:<br>complete modules, partially with GUI, as example for your own development.
+
+''Please read also the [https://github.com/universAAL/platform/wiki Platform Wiki pages] for a detailled introduction into universAAL.''
