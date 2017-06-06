@@ -84,6 +84,12 @@ Shows how to use the configuration framework.<br>
 Ontologies: -
 </blockquote>
 
+'''[[Situation-Reasoner-Client|smp.ctxt.situation.reasoner.client]]'''
+<blockquote>
+GUI for Situation Reasoner.<br>
+Ontologies: ont.che ont.phWorld, ont.situation.reasoner
+</blockquote>
+
 '''smp.mw.broker.client'''
 <blockquote>
 Shows how to write a new middleware broker, like the context bus or service bus, for distributed communication.<br>
@@ -108,7 +114,6 @@ Ontologies: ont.lighting
 Simulates some sensors by sending context events.<br>
 Ontologies: ont.device, ont.lighting, ont.phWorld, ont.profile
 </blockquote>
-
 
 '''[https://github.com/universAAL/utilities/wiki/Utility-API utils]'''
 <blockquote>
