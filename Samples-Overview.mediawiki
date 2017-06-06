@@ -87,7 +87,7 @@ Ontologies: -
 '''[[Situation-Reasoner-Client|smp.ctxt.situation.reasoner.client]]'''
 <blockquote>
 GUI for Situation Reasoner.<br>
-Ontologies: ont.che ont.phWorld, ont.situation.reasoner
+Ontologies: ont.che, ont.phWorld, ont.situation.reasoner
 </blockquote>
 
 '''smp.mw.broker.client'''
