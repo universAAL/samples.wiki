@@ -32,6 +32,14 @@ Test GUIs to test common functionalities of the different buses and some context
 Ontologies: ont.device, ont.device.extra, ont.unit, ont.che, ont.profile, ont.furniture, ont.lighting, ont.measurement, ont.phWorld
 </blockquote>
 
+'''karaf'''
+<blockquote>
+Examples for writing a karaf feature:
+* The ''mw.karaf.feature.lighting-uAAL.osgi'' is a feature for lighting client and server.
+* The ''mw.karaf.feature.ping-pong.osgi'' is a feature for smp.mw.broker.client (see below).<br>
+Ontologies: -
+</blockquote>
+
 '''lddi.bluetooth/continuaManager'''
 <blockquote>
 A client to access Continua Devices via Bluetooth.<br>
@@ -78,7 +86,8 @@ Ontologies: -
 
 '''smp.mw.broker.client'''
 <blockquote>
-Shows how to write a new middleware broker, like the context bus or service bus.<br>
+Shows how to write a new middleware broker, like the context bus or service bus, for distributed communication.<br>
+The first node just starts the broker and waits for other borkers. The second node detects the first one and sends a 'ping' message to it, which is answered with a 'pong' message.<br>
 Ontologies: -
 </blockquote>
 
