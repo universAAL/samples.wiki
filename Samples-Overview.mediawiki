@@ -26,6 +26,12 @@ Similar to ActivityHubClient<br>
 Ontologies: ont.device
 </blockquote>
 
+'''[[Integration-Tests | integration.tests]]'''
+<blockquote>
+Test GUIs to test common functionalities of the different buses and some context managers.<br>
+Ontologies: ont.device, ont.device.extra, ont.unit, ont.che, ont.profile, ont.furniture, ont.lighting, ont.measurement
+</blockquote>
+
 '''lddi.bluetooth/continuaManager'''
 <blockquote>
 A client to access Continua Devices via Bluetooth.<br>
