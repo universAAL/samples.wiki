@@ -29,7 +29,7 @@ Ontologies: ont.device
 '''[[Integration-Tests | integration.tests]]'''
 <blockquote>
 Test GUIs to test common functionalities of the different buses and some context managers.<br>
-Ontologies: ont.device, ont.device.extra, ont.unit, ont.che, ont.profile, ont.furniture, ont.lighting, ont.measurement
+Ontologies: ont.device, ont.device.extra, ont.unit, ont.che, ont.profile, ont.furniture, ont.lighting, ont.measurement, ont.phWorld
 </blockquote>
 
 '''lddi.bluetooth/continuaManager'''
@@ -72,6 +72,13 @@ Ontologies: ont.lighting
 <blockquote>
 Simulates some sensors by sending context events.<br>
 Ontologies: ont.device, ont.lighting, ont.phWorld, ont.profile
+</blockquote>
+
+
+'''[https://github.com/universAAL/utilities/wiki/Utility-API utils]'''
+<blockquote>
+Examples for the ''Utility API'', a library that simplifies the usage of the buses.<br>
+Ontologies: ont.device, ont.phWorld, ont.profile
 </blockquote>
 
 .....
