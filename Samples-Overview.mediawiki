@@ -63,6 +63,13 @@ It is recommended to use the [https://github.com/universAAL/tools.eclipse-plugin
 Ontologies: -
 </blockquote>
 
+'''simple.ui'''
+<blockquote>
+Shows how to use the UI framework. It registers an InitialServiceDialog that can be called from the Main Menu of the UI framework. Upon calling this UI Caller, a sample dialog is shown.<br>
+Requires the Dialog Manager and a UI Handler to be started in the space, and the manual entry of the UI Caller in the main menu configuration.<br>
+Ontologies: -
+</blockquote>
+
 '''smp.configurable.module'''
 <blockquote>
 Shows how to use the configuration framework.<br>
