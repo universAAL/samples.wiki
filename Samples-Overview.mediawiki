@@ -56,9 +56,28 @@ Consists of Client, Server, UI Client, and some scripts for the orchestrator<br>
 Ontologies: ont.lighting
 </blockquote>
 
+'''ont.tutorial'''
+<blockquote>
+A simple ontology with just one ontology class, some properties and an enumeration. It can be used as tutorial to write your own ontology manually.<br>
+It is recommended to use the [https://github.com/universAAL/tools.eclipse-plugins/wiki/Ontology-modelling ontology modelling tool] for this task.<br>
+Ontologies: -
+</blockquote>
+
 '''smp.configurable.module'''
 <blockquote>
 Shows how to use the configuration framework.<br>
+Ontologies: -
+</blockquote>
+
+'''smp.mw.broker.client'''
+<blockquote>
+Shows how to write a new middleware broker, like the context bus or service bus.<br>
+Ontologies: -
+</blockquote>
+
+'''smp.mw.deploymanager.client'''
+<blockquote>
+Shows how to use the deploy manager of the middleware to deploy an artifact in the Space.<br>
 Ontologies: -
 </blockquote>
 
